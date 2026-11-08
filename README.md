@@ -32,6 +32,14 @@
 
 > Turning the AI frontier into shippable engineering.
 
+## 📫 联系我
+
+欢迎交流 AI Agent 工程化、MCP 工具链与 RAG 知识库，也欢迎聊聊合作与工作机会。
+
+- 📮 邮箱：**bytevian@qq.com**
+- ✍️ 作品集：[茉灵智库 · 88lin](https://dev.88lin.eu.org)
+- 💬 社交：[公众号](https://go.88lin.eu.org/gzh) · [小红书](https://www.xiaohongshu.com/user/profile/6a9a3ba20000000013032c00) · [B站](https://space.bilibili.com/1412014683) · [抖音](https://www.douyin.com/user/MS4wLjABAAAAIC5glfOILZlHQDMcIKF0c3o2-BKTivu0BEOdaiLJP0pDQSssB9mlXCxY-M42BD9L)
+
 ## 🪄 我正在做什么
 
 <table>
@@ -143,14 +151,6 @@
 <img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/github-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" /><br>
 
 </div>
-
-## 📫 联系我
-
-欢迎交流 AI Agent 工程化、MCP 工具链与 RAG 知识库，也欢迎聊聊合作与工作机会。
-
-- 📮 邮箱：**bytevian@qq.com**
-- ✍️ 作品集：[茉灵智库 · 88lin](https://dev.88lin.eu.org)
-- 💬 社交：[公众号](https://go.88lin.eu.org/gzh) · [小红书](https://www.xiaohongshu.com/user/profile/6a9a3ba20000000013032c00) · [B站](https://space.bilibili.com/1412014683) · [抖音](https://www.douyin.com/user/MS4wLjABAAAAIC5glfOILZlHQDMcIKF0c3o2-BKTivu0BEOdaiLJP0pDQSssB9mlXCxY-M42BD9L)
 
 ---
 
