@@ -129,18 +129,18 @@
 <img src="https://skillicons.dev/icons?i=bots,astro,react,jquery,css,cpp,cs,ts,cloudflare,notion,pycharm,idea,sqlite,git&theme=light" /><br>
 
 <!-- svg -->
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/python/python-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/java/java-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/javascript/javascript-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/typescript/typescript-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/redux/redux-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/webpack/webpack-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/eslint/eslint-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/mysql/mysql-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/nginx/nginx-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/docker/docker-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/kubernetes/kubernetes-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
-<img src="https://cdn.jsdmirror.com/gh/devicons/devicon@master/icons/github/github-original.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" /><br>
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/python-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/java-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/js-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/ts-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/redux-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/webpack-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/eslint-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/mysql-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/nginx-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/docker-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/kubernetes-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 50px; margin-bottom: 0px;" />
+<img src="https://cdn.jsdmirror.com/gh/88lin/88lin@main/assets/icons/github-icon.svg" alt="icon" width="65" style="width: 65px; height: 65px; margin-right: 0px; margin-bottom: 0px;" /><br>
 
 </div>
 
